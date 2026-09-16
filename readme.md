@@ -1,1 +1,1 @@
-a description of the ecommerce site will go here.
+I am a description of an ecommerce site.
